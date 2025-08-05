@@ -1,0 +1,65 @@
+# Build directories
+/build/
+/bin/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/*.cmake
+
+# Visual Studio Code settings and cache
+.vscode/
+/.vscode/*
+
+# MacOS system files
+.DS_Store
+
+# MacOS specific
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Temporary files
+*.swp
+*.swo
+
+# Compiled object files
+*.o
+*.obj
+
+# Compiled static libraries
+*.lib
+*.a
+
+# Compiled dynamic libraries
+*.dll
+*.so
+*.dylib
+
+# Executables
+*.exe
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Other IDEs
+.idea/
+*.iml
+
+# Backup files
+*~
+
+# Coverage reports
+coverage/
+*.gcda
+*.gcno
+*.gcov
+
+# Testing
+/test-output/
+
+# cache
+.cache
