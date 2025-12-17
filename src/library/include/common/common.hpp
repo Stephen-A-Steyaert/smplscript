@@ -19,4 +19,11 @@
 */
 
 #pragma once
-#include "../entrypoint/entrypoint.hpp"
+#include "entrypoint/entrypoint.hpp"
+#include "containers/hybrid_vector.hpp"
+#include "lexer/lexer.hpp"
+#include "errors/errors.hpp"
+#include "constants/constants.hpp"
+#include "constants/constants.hpp"
+#include "position/position.hpp"
+#include "token/token.hpp"
